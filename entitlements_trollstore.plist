@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- TrollStore 专用：解除沙盒，允许直接访问局域网 -->
+	<key>platform-application</key>
+	<true/>
+	<key>com.apple.private.security.no-sandbox</key>
+	<true/>
+	<key>com.apple.private.security.storage.AppDataContainers</key>
+	<true/>
+	<key>com.apple.private.security.container-required</key>
+	<false/>
+
+	<!-- 网络：允许任意 socket（含局域网直连） -->
+	<key>com.apple.private.network.socket.tcponly</key>
+	<true/>
+	<key>com.apple.private.network.socket.nvme</key>
+	<true/>
+	<key>com.apple.private.network.extension.sysctl</key>
+	<true/>
+	<key>com.apple.private.network.flow_divert</key>
+	<true/>
+	<key>com.apple.private.nsurlsession.impersonate</key>
+	<true/>
+	<key>com.apple.private.nsurlsession.allow-cellular</key>
+	<true/>
+
+	<!-- 网络信息 -->
+	<key>com.apple.private.network.statistics</key>
+	<true/>
+	<key>com.apple.system.network</key>
+	<true/>
+
+	<!-- 调试 -->
+	<key>get-task-allow</key>
+	<true/>
+	<key>task_for_pid-allow</key>
+	<true/>
+</dict>
+</plist>
